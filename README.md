@@ -1,33 +1,37 @@
-# Yogi Yugendranath (Dr. Deepak Subedi)
+[![Free AI helpers for healers and families, in Nepali, Hindi and English](https://raw.githubusercontent.com/yogiyugendranath/claude-skills/main/docs/banner.png)](https://yogiyugendranath.github.io/claude-skills/)
 
-**Himalayan Shaman, author, and AI teacher for beginners.**
+# Namaste, I am Yogi Yugendranath
 
-Namaste. I am Yogi Yugendranath, also known by my formal name, Dr. Deepak Subedi. I come from Kaski, Nepal, and I live and work in Gurugram, India. I have spent 24+ years in the Nath Parampara, and today I walk the Aayi Panth under my Guru, Vijay Nath.
+I make free AI helpers and simple AI classes for healers, families and beginners in India and Nepal. You do not need to know coding.
 
-On GitHub I share what I am learning and building with AI, in simple language, so that people with no technical background can start using it too.
+**[Open the free download page](https://yogiyugendranath.github.io/claude-skills/)** in [नेपाली](https://yogiyugendranath.github.io/claude-skills/?lang=ne), [हिन्दी](https://yogiyugendranath.github.io/claude-skills/?lang=hi) or [English](https://yogiyugendranath.github.io/claude-skills/?lang=en).
 
-## What you will find here
+## Five free helpers for Claude
 
-| Repository | What it is for |
+| Helper | What it does |
 | --- | --- |
-| [claude-skills](https://github.com/yogiyugendranath/claude-skills) | Ready-to-use skills for Claude, with step-by-step install notes |
-| [ai-classes-for-beginners](https://github.com/yogiyugendranath/ai-classes-for-beginners) | Notes and resources from my AI classes, free and paid |
-| [beginner-ai-apps](https://github.com/yogiyugendranath/beginner-ai-apps) | Small, simple apps made for people who are new to AI |
+| [Session guide](https://github.com/yogiyugendranath/claude-skills/tree/main/skills/healer-session-guide) | Helps a healer look after a client safely, from first questions to aftercare |
+| [Message writer](https://github.com/yogiyugendranath/claude-skills/tree/main/skills/healer-message-writer) | Writes WhatsApp replies, posts and notices without false cure claims |
+| [Practice organizer](https://github.com/yogiyugendranath/claude-skills/tree/main/skills/healer-practice-organizer) | Keeps bookings, income, expenses and fees in order |
+| [Everyday problem guide](https://github.com/yogiyugendranath/claude-skills/tree/main/skills/everyday-problem-guide) | Finds one calm next step in family, money, exam or work worries |
+| [Sadhana planner](https://github.com/yogiyugendranath/claude-skills/tree/main/skills/daily-sadhana-planner) | Builds a small daily practice around your time and health |
 
-## AI classes
+## Learn AI from the beginning
 
-I am starting AI classes for complete beginners: first free sessions, then deeper paid courses. They are taught in plain English, Hindi and Nepali. Watch the [ai-classes-for-beginners](https://github.com/yogiyugendranath/ai-classes-for-beginners) repository for dates and material.
+I am starting AI classes for complete beginners, taught in plain English, Hindi and Nepali. Free sessions come first, then deeper paid courses. Dates and material will be in [ai-classes-for-beginners](https://github.com/yogiyugendranath/ai-classes-for-beginners).
 
-## Books
+## About me
 
-- *Gorakshanath's Flame: Fire of The Himalayan Shamans*
-- *Veils of Fire: A Journey Into Tantric Rituals At The Edge Of Life And Death*
-- *The Knock Inside*
+My formal name is Dr. Deepak Subedi. I come from Kaski, Nepal, and live and work in Gurugram, India. I have spent 24+ years in the Nath Parampara, and today I walk the Aayi Panth under my Guru, Vijay Nath.
 
-## How to follow along
+I want science and spirituality to stand together, and people to think for themselves.
 
-- Press **Follow** on this profile to hear about new skills, classes and apps.
-- Press **Star** on a repository you find useful. It helps other beginners find it.
-- Open an **Issue** in any repository to ask a question or suggest a topic.
+**Books:** *Gorakshanath's Flame: Fire of The Himalayan Shamans*, *Veils of Fire: A Journey Into Tantric Rituals At The Edge Of Life And Death*, and *The Knock Inside* (co-author).
+
+## Stay in touch
+
+[Website](https://drsubedi.academy) | [Classes](https://learn.drsubedi.academy) | [YouTube](https://www.youtube.com/@thehimalayanshaman) | [Instagram](https://www.instagram.com/thehimalayanshaman/)
+
+Found a mistake, or want a new helper? [Tell me here](https://github.com/yogiyugendranath/claude-skills/issues).
 
 Jai Kaali. Har Har Mahadev.
