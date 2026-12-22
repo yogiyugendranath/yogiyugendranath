@@ -1,4 +1,4 @@
-[![Free AI helpers for healers and families, in Nepali, Hindi and English](https://raw.githubusercontent.com/yogiyugendranath/claude-skills/main/docs/banner.png)](https://yogiyugendranath.github.io/claude-skills/)
+[![Free AI skills for Devi, mantra, jyotish, healing and daily life, by Yogi Yugendranath](https://raw.githubusercontent.com/yogiyugendranath/claude-skills/main/docs/banner.png)](https://yogiyugendranath.github.io/claude-skills/)
 
 # Namaste, I am Yogi Yugendranath
 
@@ -6,13 +6,13 @@ I make free AI helpers and simple AI classes for healers, families and beginners
 
 **[Open the free download page](https://yogiyugendranath.github.io/claude-skills/)** in [नेपाली](https://yogiyugendranath.github.io/claude-skills/?lang=ne), [हिन्दी](https://yogiyugendranath.github.io/claude-skills/?lang=hi) or [English](https://yogiyugendranath.github.io/claude-skills/?lang=en).
 
-## 17 free helpers for Claude
+## 18 free helpers for Claude
 
 | For | Helpers |
 | --- | --- |
 | **Healing** (उपचार) | [Look after a client well](https://github.com/yogiyugendranath/claude-skills/tree/main/skills/healer-session-guide), [Write messages people trust](https://github.com/yogiyugendranath/claude-skills/tree/main/skills/healer-message-writer), [Keep work and money in order](https://github.com/yogiyugendranath/claude-skills/tree/main/skills/healer-practice-organizer), [Reiki, Lama Fera and energy healing](https://github.com/yogiyugendranath/claude-skills/tree/main/skills/energy-healing-guide) |
 | **Daily life** (दैनिक जीवन) | [Find the next step in a problem](https://github.com/yogiyugendranath/claude-skills/tree/main/skills/everyday-problem-guide), [Fear of jadu tona, nazar or black magic](https://github.com/yogiyugendranath/claude-skills/tree/main/skills/jadu-tona-help), [Run a small shop or home business](https://github.com/yogiyugendranath/claude-skills/tree/main/skills/small-shop-helper) |
-| **Devi, mantra** (देवी, मन्त्र) | [Kali, Das Mahavidya, Navadurga and tantra](https://github.com/yogiyugendranath/claude-skills/tree/main/skills/devi-tantra-guide), [Mantra, yantra and japa](https://github.com/yogiyugendranath/claude-skills/tree/main/skills/mantra-yantra-guide), [Bhagavad Gita for real life](https://github.com/yogiyugendranath/claude-skills/tree/main/skills/gita-life-guide), [Build a small daily practice](https://github.com/yogiyugendranath/claude-skills/tree/main/skills/daily-sadhana-planner) |
+| **Devi, mantra** (देवी, मन्त्र) | [Kali, Das Mahavidya, Navadurga and tantra](https://github.com/yogiyugendranath/claude-skills/tree/main/skills/devi-tantra-guide), [Maa Kali: forms, mantra, stotra and sadhana](https://github.com/yogiyugendranath/claude-skills/tree/main/skills/kali-sadhana-guide), [Mantra, yantra and japa](https://github.com/yogiyugendranath/claude-skills/tree/main/skills/mantra-yantra-guide), [Bhagavad Gita for real life](https://github.com/yogiyugendranath/claude-skills/tree/main/skills/gita-life-guide), [Build a small daily practice](https://github.com/yogiyugendranath/claude-skills/tree/main/skills/daily-sadhana-planner) |
 | **Tirtha** (तीर्थ) | [Shakti Peeths and Devi temples of Nepal](https://github.com/yogiyugendranath/claude-skills/tree/main/skills/nepal-shakti-peeth-guide), [12 Jyotirlinga and Shakti Peeth yatra](https://github.com/yogiyugendranath/claude-skills/tree/main/skills/tirtha-yatra-planner) |
 | **Jyotish, mind** (ज्योतिष, मन) | [Understand a kundli without fear](https://github.com/yogiyugendranath/claude-skills/tree/main/skills/kundli-jyotish-guide), [Numerology (Ank Jyotish)](https://github.com/yogiyugendranath/claude-skills/tree/main/skills/numerology-ank-jyotish), [Self-hypnosis and past life regression](https://github.com/yogiyugendranath/claude-skills/tree/main/skills/hypnosis-plr-guide), [Astral travel, dreams and sleep paralysis](https://github.com/yogiyugendranath/claude-skills/tree/main/skills/astral-travel-journal) |
 
